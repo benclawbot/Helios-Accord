@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/hero.svg" alt="Helios Accord hero banner" width="100%" />
+  <img src="assets/project-house-game-hero.webp" alt="Helios Accord hero banner" width="100%" />
 
   <h1>Helios Accord</h1>
   <p><strong>A playable grand-strategy game about governing humanity across one living solar system.</strong></p>
